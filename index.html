@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paris Nostálgica - Guia da Cidade Luz</title>
+    <title>Paris Nostálgica - Guia Completo da Cidade Luz</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -15,6 +15,7 @@
         <div class="overlay">
             <h1>Paris</h1>
             <p class="subtitle">Uma viagem nostálgica à Cidade Luz</p>
+            <a href="#historia" class="btn-hero">Explorar Guia</a>
         </div>
     </header>
 
@@ -23,15 +24,21 @@
         <a href="#pontos-turisticos">Monumentos</a>
         <a href="#gastronomia">Gastronomia</a>
         <a href="#bairros">Bairros</a>
+        <a href="#estacoes">Estações & Clima</a>
+        <a href="#literatura">Arte & Cinema</a>
+        <a href="#contato">Contato</a>
     </nav>
 
     <main class="container">
         
+        <!-- História -->
         <section id="historia" class="card">
             <h2>A Magia do Passado</h2>
             <p>Paris não é apenas uma capital moderna; é um museu a céu aberto enriquecido por séculos de arte, revoluções e literatura. Fundada na Pré-História pela tribo celta dos <em>Parisii</em> às margens do Rio Sena, a cidade preserva em cada esquina o charme da <em>Belle Époque</em> e o espírito dos anos 1920, quando intelectuais e artistas se reuniam nos cafés de Saint-Germain-des-Prés.</p>
+            <p>Durante o século XIX, sob a liderança do Barão Haussmann, Paris passou por uma transformação urbana radical que desenhou os amplos boulevards, parques e edifícios em pedra de estilo neoclássico que definem seu visual inconfundível até hoje.</p>
         </section>
 
+        <!-- Monumentos -->
         <section id="pontos-turisticos">
             <h2>Locais Emblemáticos</h2>
             <div class="grid">
@@ -39,22 +46,33 @@
                     <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=600&q=80" alt="Torre Eiffel em tom vintage">
                     <h3>Torre Eiffel</h3>
                     <p>Projetada por Gustave Eiffel para a Exposição Universal de 1889, a "Dama de Ferro" ergue-se com 330 metros de altura, oferecendo uma vista inesquecível do horizonte parisiense.</p>
+                    <span class="tag">7º Arrondissement</span>
                 </article>
 
                 <article class="card-item">
                     <img src="https://images.unsplash.com/photo-1543349689-9a4d426bee8e?auto=format&fit=crop&w=600&q=80" alt="Museu do Louvre">
                     <h3>Museu do Louvre</h3>
                     <p>O maior museu de arte do mundo ocupa o antigo Palácio Real e abriga milhares de obras-primas, incluindo a Mona Lisa e a Vênus de Milo.</p>
+                    <span class="tag">1º Arrondissement</span>
                 </article>
 
                 <article class="card-item">
                     <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80" alt="Arco do Triunfo em estilo vintage">
                     <h3>Arco do Triunfo</h3>
                     <p>Encomendado por Napoleão Bonaparte em 1806, o monumento celebra as vitórias do exército francês na célebre avenida Champs-Élysées.</p>
+                    <span class="tag">8º Arrondissement</span>
+                </article>
+
+                <article class="card-item">
+                    <img src="https://images.unsplash.com/photo-1549144511-f099e773c147?auto=format&fit=crop&w=600&q=80" alt="Catedral de Notre-Dame">
+                    <h3>Catedral de Notre-Dame</h3>
+                    <p>Uma joia da arquitetura gótica francesa medieval, localizada na Île de la Cité, famosa por suas rosáceas, vitrais e gárgulas históricas.</p>
+                    <span class="tag">4º Arrondissement</span>
                 </article>
             </div>
         </section>
 
+        <!-- Gastronomia -->
         <section id="gastronomia" class="card reverse">
             <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Café e croissant em Paris" class="img-side">
             <div class="text-side">
@@ -64,28 +82,123 @@
                     <li><strong>Croissant e Pain au Chocolat:</strong> Folhados amanteigados perfeitos para o café da manhã.</li>
                     <li><strong>Macarons:</strong> Delicados biscoitos coloridos à base de farinha de amêndoa.</li>
                     <li><strong>Sopa de Cebola (Soupe à l'oignon):</strong> Prato reconfortante servido com pão gratinado e queijo Gruyère.</li>
+                    <li><strong>Confit de Canard:</strong> Coxa de pato curada e lentamente assada em sua própria gordura até ficar macia.</li>
+                    <li><strong>Crème Brûlée:</strong> Sobremesa cremosa à base de baunilha coberta por uma camada crocante de açúcar queimado.</li>
                 </ul>
             </div>
         </section>
 
+        <!-- Bairros -->
         <section id="bairros">
             <h2>Bairros Históricos</h2>
             <div class="grid">
                 <article class="card-item">
                     <h3>Montmartre</h3>
-                    <p>O charmoso bairro dos artistas no topo da colina, coroado pela Basílica de Sacré-Cœur e repleto de pintores de rua.</p>
+                    <p>O charmoso bairro dos artistas no topo da colina, coroado pela Basílica de Sacré-Cœur e repleto de pintores de rua, ruelas de paralelepípedos e moinhos antigos.</p>
                 </article>
                 <article class="card-item">
                     <h3>Le Marais</h3>
-                    <p>Conhecido por suas galerias de arte, arquitetura medieval preservada, lojas vintage e mansões dos séculos XVII e XVIII.</p>
+                    <p>Conhecido por suas galerias de arte, arquitetura medieval preservada, lojas vintage, pátios escondidos e mansões dos séculos XVII e XVIII.</p>
+                </article>
+                <article class="card-item">
+                    <h3>Saint-Germain-des-Prés</h3>
+                    <p>O coração intelectual da cidade, célebre pelos cafés históricos como Les Deux Magots e Café de Flore, frequentados por Simone de Beauvoir e Hemingway.</p>
+                </article>
+                <article class="card-item">
+                    <h3>Quartier Latin</h3>
+                    <p>Famoso pela histórica universidade Sorbonne, livrarias boêmias como a Shakespeare and Company e ruelas vibrantes cheias de estudantes.</p>
                 </article>
             </div>
+        </section>
+
+        <!-- Tabela de Estações do Ano -->
+        <section id="estacoes" class="card">
+            <h2>Quando Visitar: Estações em Paris</h2>
+            <p style="margin-bottom: 1.5rem; text-align: center;">Cada época do ano revela uma atmosfera única na capital francesa:</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Estação</th>
+                            <th>Meses</th>
+                            <th>Temperatura Média</th>
+                            <th>Atmosfera Nostálgica</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Primavera</strong></td>
+                            <td>Março a Maio</td>
+                            <td>12°C a 20°C</td>
+                            <td>Jardins floridos, cerejeiras em flor perto da Notre-Dame.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Verão</strong></td>
+                            <td>Junho a Agosto</td>
+                            <td>20°C a 26°C</td>
+                            <td>Dias longos, piqueniques à beira do Rio Sena até o entardecer.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Outono</strong></td>
+                            <td>Setembro a Novembro</td>
+                            <td>8°C a 16°C</td>
+                            <td>Folhas douradas nos Jardins de Luxemburgo e tom melancólico ideal.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Inverno</strong></td>
+                            <td>Dezembro a Fevereiro</td>
+                            <td>3°C a 8°C</td>
+                            <td>Luzes de Natal, cafés aconchegantes e garoa charmosa nas ruas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Arte e Cinema -->
+        <section id="literatura">
+            <h2>Paris no Cinema e na Literatura</h2>
+            <div class="grid trio">
+                <div class="card-item-small">
+                    <h3>Meia-Noite em Paris</h3>
+                    <p>Filme de Woody Allen que homenageia a Paris dos anos 1920 e a Era do Jazz com um toque de realismo fantástico.</p>
+                </div>
+                <div class="card-item-small">
+                    <h3>O Fabuloso Destino de Amélie Poulain</h3>
+                    <p>Um olhar poético e sonhador sobre o bairro de Montmartre, repleto de paletas quentes e nostalgia.</p>
+                </div>
+                <div class="card-item-small">
+                    <h3>O Sol Também Se Levanta</h3>
+                    <p>Romance de Ernest Hemingway que retrata a geração perdida de escritores expatriados nos cafés parisienses.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulário de Contato -->
+        <section id="contato" class="card">
+            <h2>Envie uma Mensagem</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Quer compartilhar suas memórias sobre Paris ou tirar dúvidas? Escreva para nós!</p>
+            <form class="form-vintage" action="#" method="post" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso!');">
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Sua Mensagem / Memória</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva aqui..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
         </section>
 
     </main>
 
     <footer>
-        <p>Paris Nostálgica &copy; 2026 — Desenvolvido por Eduarda, Julia Tarifa, Isabella Eduarda </p>
+        <p>Paris Nostálgica &copy; 2026 — Criado com carinho por Eduarda, Julia Tarifa e Isabella Eduarda</p>
     </footer>
 
 </body>
